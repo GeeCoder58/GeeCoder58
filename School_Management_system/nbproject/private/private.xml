@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/model/Course.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/model/User.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/model/Attendance.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/dao/AddressDAO.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/web/register.jsp</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/web/login.jsp</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/controller/RegisterServlet.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/controller/AttendanceServlet.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/web/studentDashboard.jsp</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/model/Address.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/util/DBConnection.java</file>
+            <file>file:/C:/Users/Mope%20Makhooa/Documents/NetBeansProjects/School_Management_system/src/java/dao/AttendanceDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
